@@ -1,0 +1,5 @@
+# Requirements needed when generating releases. See BUILD.rst for details.
+rpaframework
+robotframework 
+robotframework-seleniumlibrary 
+webdriver-manager
