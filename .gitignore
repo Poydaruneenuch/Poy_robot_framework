@@ -1,0 +1,10 @@
+.venv/
+
+*log.html
+*output.html
+*report.html
+*.xml
+*.log
+*.png
+.cfg
+__pycache__
